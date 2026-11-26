@@ -18,10 +18,19 @@ from room_eq.smoke import metrics, middle_plane, select_receivers
 from room_eq.solvers import generalized_gauss_newton, lbfgsb, projected_gradient_norm
 
 
-def spatial_splits(receivers, config):
-    """Reserve the same block for every repeat and use nested training sets."""
+ORIENTATIONS = {"+x": (0, 1), "-x": (0, -1), "+y": (1, 1), "-y": (1, -1)}
+
+
+def spatial_splits(receivers, config, orientation="+x"):
+    """Reserve the same block for every repeat and use nested training sets.
+
+    ``orientation`` names the side of the plane that holds the test block:
+    "+x" (the original protocol) tests on x >= min_test_x_m and trains on
+    x <= max_training_x_m; the other values mirror or rotate that layout.
+    """
     plane, _ = middle_plane(receivers)
-    x = receivers[plane, 0]
+    axis, sign = ORIENTATIONS[orientation]
+    x = sign * receivers[plane, axis]
     cutoff = config["max_training_x_m"]
     test_start = config["min_test_x_m"]
     if cutoff >= test_start:

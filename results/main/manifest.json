@@ -1,5 +1,5 @@
 {
-  "archive": "data\\raw\\S1-M3969_npy.zip",
+  "archive": "data/raw/S1-M3969_npy.zip",
   "dataset_record": "https://zenodo.org/records/10852693",
   "release_md5": "2cb598eb44bb9905560c545db7af3432",
   "sample_rate_hz": 48000,
