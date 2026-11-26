@@ -1,7 +1,7 @@
 {
   "dataset": {
     "record": "https://zenodo.org/records/10852693",
-    "archive": "data\\raw\\S1-M3969_npy.zip",
+    "archive": "data/raw/S1-M3969_npy.zip",
     "release_md5": "2cb598eb44bb9905560c545db7af3432",
     "sample_rate_hz": 48000,
     "source_xyz_m": [
@@ -69,46 +69,46 @@
     1795
   ],
   "training_pooled_rmse_floor_db": 3.613636352506516,
-  "max_eq_boost_db": 8.217796517824167,
+  "max_eq_boost_db": 8.218059187551754,
   "solver": {
     "method": "SciPy least_squares trf",
     "success": true,
     "status": 2,
     "message": "`ftol` termination condition is satisfied.",
-    "seconds": 0.39957079995656386,
-    "nfev": 463,
-    "njev": 412
+    "seconds": 0.6283681249478832,
+    "nfev": 624,
+    "njev": 593
   },
   "training": {
     "no_eq": {
       "mean_seat_rmse_db": 6.926154189194622,
-      "pooled_rmse_db": 6.996591856764906,
-      "worst_seat_rmse_db": 8.736106528688568,
-      "p95_seat_rmse_db": 8.374194900776727,
-      "max_abs_deviation_db": 26.063094807423184
+      "pooled_rmse_db": 6.996591856764905,
+      "worst_seat_rmse_db": 8.73610652868857,
+      "p95_seat_rmse_db": 8.374194900776729,
+      "max_abs_deviation_db": 26.063094807423226
     },
     "mean_eq": {
-      "mean_seat_rmse_db": 4.391199386232004,
-      "pooled_rmse_db": 4.432647405412897,
-      "worst_seat_rmse_db": 5.273635824540434,
-      "p95_seat_rmse_db": 5.245582921551797,
-      "max_abs_deviation_db": 24.500362938204134
+      "mean_seat_rmse_db": 4.3911894948975885,
+      "pooled_rmse_db": 4.43263502342642,
+      "worst_seat_rmse_db": 5.273591083141948,
+      "p95_seat_rmse_db": 5.245559897349627,
+      "max_abs_deviation_db": 24.500239194127104
     }
   },
   "test": {
     "no_eq": {
-      "mean_seat_rmse_db": 6.787490301883886,
-      "pooled_rmse_db": 6.84544394422679,
+      "mean_seat_rmse_db": 6.787490301883885,
+      "pooled_rmse_db": 6.845443944226789,
       "worst_seat_rmse_db": 8.127620476762887,
-      "p95_seat_rmse_db": 8.087391962223801,
-      "max_abs_deviation_db": 46.628396051917
+      "p95_seat_rmse_db": 8.087391962223794,
+      "max_abs_deviation_db": 46.62839605191676
     },
     "mean_eq": {
-      "mean_seat_rmse_db": 4.543835471818761,
-      "pooled_rmse_db": 4.618264454689795,
-      "worst_seat_rmse_db": 6.028095164909818,
-      "p95_seat_rmse_db": 5.854831514544415,
-      "max_abs_deviation_db": 39.26334044267227
+      "mean_seat_rmse_db": 4.543845447856433,
+      "pooled_rmse_db": 4.618272863344742,
+      "worst_seat_rmse_db": 6.028077593056306,
+      "p95_seat_rmse_db": 5.854829866131034,
+      "max_abs_deviation_db": 39.26344222610498
     }
   }
 }

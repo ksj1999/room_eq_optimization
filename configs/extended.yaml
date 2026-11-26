@@ -1,0 +1,54 @@
+# Settings for the extended studies. Fitting settings (band, bounds,
+# regularization, tolerance, budgets) come from main.yaml and smoke.yaml.
+main_config: main.yaml
+orientations: ["+x", "-x", "+y", "-y"]
+
+solver_study:
+  # The first four seeds repeat the matched benchmark starts.
+  multistart_seeds: [11, 23, 37, 59]
+  extra_multistart_seeds: 46
+  extra_seed_offset: 7000
+  history_starts: 5
+  de_seeds: [8101, 8102, 8103, 8104, 8105]
+  de_budget: 60000
+  de_polish_budget: 2500
+  best_of_k_permutations: 4000
+
+spatial_cv:
+  seeds: [101, 202, 303, 404, 505, 606, 707, 808, 909, 1010]
+  bootstrap_draws: 4000
+  bootstrap_seed: 9001
+
+filter_count:
+  counts: [2, 4, 6, 8, 10, 12]
+  seeds: [101, 202, 303]
+  train_count: 20
+
+sensitivity:
+  seeds: [101, 202, 303]
+  train_count: 20
+  noise_db: [0.5, 1.0, 2.0, 4.0]
+  jitter_m: [0.05, 0.10]
+  draws: 5
+  noise_seed: 9101
+
+weighting:
+  schemes: [uniform, erb, linear]
+  seeds: [101, 202, 303]
+  train_count: 20
+
+wideband:
+  band_hz: [50, 16000]
+  frequency_count: 256
+  octave_fraction: 6
+  filter_counts: [6, 10]
+  seeds: [101, 202, 303]
+  training_counts: [3, 20]
+
+audio:
+  seed: 101
+  train_count: 20
+  orientation: "+x"
+  duration_s: 6.0
+  peak: 0.89
+  synthesis_seed: 9201
