@@ -14,6 +14,15 @@ data/cache/
 !/results/main/
 !/results/ablation/
 !/results/initialization/
+!/results/solvers/
+!/results/spatial_cv/
+!/results/filter_count/
+!/results/sensitivity/
+!/results/weighting/
+!/results/wideband/
+!/results/audio/
+!/results/key_results.json
+!/results/KEY_RESULTS.md
 report/*.aux
 report/*.log
 report/*.out
@@ -22,3 +31,11 @@ presentation/*.log
 presentation/*.out
 dist/
 /Robust_Multi_Seat_Room_Equalization_Project_Proposal.docx
+
+# Local presentation planning notes (not part of the submission)
+/presentation/plan/
+/presentation/build/node_modules/
+~$*
+
+# Presentation working files stay local
+/presentation/

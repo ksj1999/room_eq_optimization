@@ -1,0 +1,95 @@
+{
+  "archive": "data/raw/S1-M3969_npy.zip",
+  "dataset_record": "https://zenodo.org/records/10852693",
+  "release_md5": "2cb598eb44bb9905560c545db7af3432",
+  "sample_rate_hz": 48000,
+  "source_xyz_m": [
+    2.0,
+    1.5,
+    0.0
+  ],
+  "plane_z_m": 0.0,
+  "config": {
+    "seed": 5403,
+    "band_hz": [
+      50,
+      500
+    ],
+    "frequency_count": 128,
+    "fft_length": 32768,
+    "magnitude_floor": 1e-12,
+    "train_count": 9,
+    "test_count": 12,
+    "filter_count": 6,
+    "gain_bounds_db": [
+      -12,
+      6
+    ],
+    "q_bounds": [
+      0.3,
+      10
+    ],
+    "initial_gain_db": -1.0,
+    "initial_q": 1.0,
+    "gain_regularization": 0.01,
+    "max_nfev": 1500,
+    "smoke_config": "smoke.yaml",
+    "alpha_values": [
+      0.0,
+      0.25,
+      0.5,
+      0.75,
+      1.0
+    ],
+    "primary_robust_alpha": 0.5,
+    "temperature_db_squared": 2.0,
+    "start_seeds": [
+      11,
+      23,
+      37,
+      59
+    ],
+    "spatial_starts": 3,
+    "spatial_seeds": [
+      101,
+      202,
+      303
+    ],
+    "training_counts": [
+      3,
+      10,
+      20
+    ],
+    "max_training_x_m": 0.0,
+    "min_test_x_m": 0.25,
+    "evaluation_budget": 2500,
+    "projected_gradient_tolerance": 0.0001
+  },
+  "wideband": {
+    "band_hz": [
+      50,
+      16000
+    ],
+    "frequency_count": 256,
+    "octave_fraction": 6,
+    "filter_counts": [
+      6,
+      10
+    ],
+    "seeds": [
+      101,
+      202,
+      303
+    ],
+    "training_counts": [
+      3,
+      20
+    ]
+  },
+  "orientations": [
+    "+x",
+    "-x",
+    "+y",
+    "-y"
+  ]
+}

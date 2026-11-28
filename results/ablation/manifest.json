@@ -1,6 +1,6 @@
 {
-  "main_results": "results\\main",
-  "archive": "data\\raw\\S1-M3969_npy.zip",
+  "main_results": "results/main",
+  "archive": "data/raw/S1-M3969_npy.zip",
   "training_ids": [
     1881,
     1926,
