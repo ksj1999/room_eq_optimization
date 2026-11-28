@@ -326,12 +326,10 @@ original four studies (under a minute).
   [results/key_results.json](results/key_results.json).
 
 The [course report](report/room_equalization.pdf) describes the methods and
-results. For a 17-minute presentation, use the [slide deck](presentation/room_equalization_slides.pdf)
-and [timed notes](presentation/speaker_notes.txt). With pdfLaTeX and Latin
-Modern fonts installed, rebuild the documents after generating the results:
+results. With pdfLaTeX and Latin Modern fonts installed, rebuild it after
+generating the results:
 
 ```bash
 pdflatex -interaction=nonstopmode -halt-on-error -output-directory=report report/room_equalization.tex
 pdflatex -interaction=nonstopmode -halt-on-error -output-directory=report report/room_equalization.tex
-pdflatex -interaction=nonstopmode -halt-on-error -output-directory=presentation presentation/room_equalization_slides.tex
 ```
