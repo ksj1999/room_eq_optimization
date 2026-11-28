@@ -26,7 +26,7 @@ The [project specification](PROJECT_SPEC.md) gives the original research plan, m
 | 50 Hz–16 kHz band | 256 points with 1/6-octave power smoothing and 6 or 10 filters, plus a smoothing check at 50–500 Hz. | [Wideband summary](results/wideband/summary.csv) |
 | Theoretical lower bounds | Unrestricted per-frequency correction: closed-form mean floor, smooth-objective floor, exact mean/max floor, and the worst-seat floor. | [bounds.py](src/room_eq/bounds.py), [spatial floors](results/spatial_cv/bounds.csv) |
 | Audio demonstration | Synthesized dry clip rendered through measured responses at four seats with and without EQ, loudness matched. | [Audio manifest](results/audio/manifest.json) |
-| Report and presentation | 11-page report and 12-slide deck with timed notes (written before the extended studies; see "Report updates" below). | [Report](report/room_equalization.pdf), [slides](presentation/room_equalization_slides.pdf) |
+| Report and presentation | 11-page report (written before the extended studies; see "Report updates" below). The class presentation is kept outside the repository. | [Report](report/room_equalization.pdf) |
 
 ### Scope changes from the proposal
 
