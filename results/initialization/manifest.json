@@ -1,6 +1,6 @@
 {
-  "main_results": "results\\main",
-  "archive": "data\\raw\\S1-M3969_npy.zip",
+  "main_results": "results/main",
+  "archive": "data/raw/S1-M3969_npy.zip",
   "config": {
     "seed": 5403,
     "band_hz": [
